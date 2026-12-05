@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 245">
+<title>Angular aliasing near zero. Added five-degree samples fall below the recorded ten-degree grid.</title>
+<rect width="620" height="245" fill="#0d0d0d"/>
+<path d="M80 70H580M80 130H580M80 190H580M330 53V197" stroke="#555" stroke-dasharray="3 4"/>
+<g font-size="16" font-family="monospace" fill="#d2cfcc">
+<text x="27" y="32">Drum gap (mm)</text><text x="27" y="75">1.0</text><text x="27" y="135">0.8</text><text x="27" y="195">0.6</text>
+<text x="72" y="221">−40°</text><text x="322" y="221">0°</text><text x="555" y="221">40°</text>
+<text x="278" y="32" fill="#ff83ab">● 10° grid</text><text x="416" y="32" fill="#8fd9cb">■ 5° additions</text>
+</g><circle cx="330" cy="130.913" r="5" fill="#ff83ab"/><rect x="356" y="158.421" width="8" height="8" fill="#8fd9cb"/><circle cx="390" cy="130.913" r="5" fill="#ff83ab"/><rect x="416" y="151.129" width="8" height="8" fill="#8fd9cb"/><circle cx="450" cy="116.384" r="5" fill="#ff83ab"/><rect x="476" y="136.600" width="8" height="8" fill="#8fd9cb"/><circle cx="510" cy="101.855" r="5" fill="#ff83ab"/><rect x="536" y="114.945" width="8" height="8" fill="#8fd9cb"/><circle cx="570" cy="73.238" r="5" fill="#ff83ab"/><circle cx="90" cy="73.238" r="5" fill="#ff83ab"/><rect x="116" y="114.945" width="8" height="8" fill="#8fd9cb"/><circle cx="150" cy="101.855" r="5" fill="#ff83ab"/><rect x="176" y="136.600" width="8" height="8" fill="#8fd9cb"/><circle cx="210" cy="116.384" r="5" fill="#ff83ab"/><rect x="236" y="151.129" width="8" height="8" fill="#8fd9cb"/><circle cx="270" cy="130.913" r="5" fill="#ff83ab"/><rect x="296" y="158.421" width="8" height="8" fill="#8fd9cb"/></svg>

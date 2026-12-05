@@ -82,3 +82,18 @@ The benchmark is one process with a warm Warp disk cache. The first case include
 ## Attribution
 
 [Axial Compute Runout 0.1.0](https://github.com/Axial-Compute/runout/tree/bc1fa5e0d919429add1164e8ed535d0f01096407) · [Apache 2.0](Runout-LICENSE). Installed unmodified. The CLI witness helper is private and revision-sensitive. The adapter checks the installed Python source digest. CUDA, Warp CPU and NumPy dispatch exist upstream. This release explicitly uses CPU for all four methods and exercises NumPy for a distance parity test. Manifold supplies closed-solid Booleans. No third-party engine code is shipped in the browser. No outbound license change for the host repository.
+
+## Follow-up experiment · angular aliasing
+
+![Gap near zero. The five-degree additions fall below neighboring samples.](results/facets.svg)
+
+The instrument replays the original 10° grid. [A second execution](results/sensitivity.json) adds the half steps without changing the instrument. Reproduce it with `python mechanical/sensitivity.py --out extra`.
+
+| 36-sided meshes | 10° grid minimum | 5° grid minimum | Failing samples at 5° |
+|---|---:|---:|---:|
+| Centered | 3.985 mm | 3.886 mm | 0 / 72 |
+| Eccentric | 0.797 mm | 0.692 mm | 43 / 72 |
+
+The eccentric minimum shifts to ±5° within numerical tolerance. Even the centered polygonal rotor loses almost 0.1 mm at the half step. The original grid always aligns the facets. Halfway through a step, a rotor vertex faces a housing facet, changing the rotor support from 26 cos(π/36) to 26 mm. The script checks each measured gap against the bore apothem minus that support and the largest offset projection on a bore normal. This sampling effect belongs to the polygonal solids. It does not establish a corresponding variation for smooth cylinders or a continuous lower bound.
+
+The same script exercises static separation, two poses, a 512-ray wall sample and blocked withdrawal in both Warp CPU and NumPy on 12-facet inputs. Both agree with independent dimensional checks within the stated script tolerances. The withdrawal probe isolates shaft and retainer. CUDA remains untested.
