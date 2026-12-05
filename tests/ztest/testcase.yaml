@@ -1,0 +1,7 @@
+tests:
+  mp07.controller.interlocks:
+    platform_allow:
+      - native_sim/native/64
+    tags:
+      - simulation
+      - kernel

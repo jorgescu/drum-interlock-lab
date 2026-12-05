@@ -1,0 +1,16 @@
+{
+  "project": "drum-interlock",
+  "seed": 7,
+  "inputs": [
+    "simulator/catalog.json",
+    "fixtures/open_door.json",
+    "fixtures/stuck_level.json"
+  ],
+  "seeds": 16,
+  "targets": [
+    25,
+    30,
+    35,
+    40
+  ]
+}

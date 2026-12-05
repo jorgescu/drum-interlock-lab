@@ -1,0 +1,19 @@
+{
+  "states": ["IDLE","FILLING","HEATING","WASH","RINSE","DRAIN","SPIN","STOPPING","COMPLETE","FAULT"],
+  "reasons": ["OK","DOOR_OPEN","LEVEL_TIMEOUT","TEMP_HIGH","NO_ROTATION","TEMP_INVALID","EVENT_LOSS","WATER_LOST","DRAIN_TIMEOUT","HEAT_TIMEOUT","UNEXPECTED_WATER","BAD_SAMPLE","STOP_TIMEOUT","STEP_GAP"],
+  "disturbances": ["NORMAL","STUCK_LEVEL","OVER_TEMP","OPEN_DOOR","MOTOR_STALL","OPEN_PROBE","OVERFLOW","BLOCKED_DRAIN","WATER_LEAK","COLD_HEATER"],
+  "fields": ["tick","state","reason","commands","level","temp_dc","rpm","door","temp_ok","plant_level","state_age","disturbance"],
+  "outputs": {"inlet":1,"heater":2,"agitate":4,"pump":8,"spin":16},
+  "scenarios": [
+    ["Nominal cycle","IDLE","NORMAL","OK"],
+    ["Water sensor stuck","FILLING","STUCK_LEVEL","LEVEL_TIMEOUT"],
+    ["Overtemperature","HEATING","OVER_TEMP","TEMP_HIGH"],
+    ["Door opened","HEATING","OPEN_DOOR","DOOR_OPEN"],
+    ["Motor timeout","WASH","MOTOR_STALL","NO_ROTATION"],
+    ["Probe disconnected","HEATING","OPEN_PROBE","TEMP_INVALID"],
+    ["Event queue overflow","HEATING","OVERFLOW","EVENT_LOSS"],
+    ["Drain blocked","DRAIN","BLOCKED_DRAIN","DRAIN_TIMEOUT"],
+    ["Water lost","HEATING","WATER_LEAK","WATER_LOST"],
+    ["Heater unresponsive","HEATING","COLD_HEATER","HEAT_TIMEOUT"]
+  ]
+}

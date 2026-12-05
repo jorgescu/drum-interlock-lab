@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "seed",
+    "target_c",
+    "trigger",
+    "disturbance"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1,
+      "type": "integer"
+    },
+    "seed": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 65535
+    },
+    "target_c": {
+      "type": "integer",
+      "enum": [
+        25,
+        30,
+        35,
+        40
+      ]
+    },
+    "trigger": {
+      "type": "string",
+      "enum": [
+        "IDLE",
+        "FILLING",
+        "HEATING",
+        "WASH",
+        "RINSE",
+        "DRAIN",
+        "SPIN",
+        "STOPPING"
+      ]
+    },
+    "disturbance": {
+      "type": "string",
+      "enum": [
+        "NORMAL",
+        "STUCK_LEVEL",
+        "OVER_TEMP",
+        "OPEN_DOOR",
+        "MOTOR_STALL",
+        "OPEN_PROBE",
+        "OVERFLOW",
+        "BLOCKED_DRAIN",
+        "WATER_LEAK",
+        "COLD_HEATER"
+      ]
+    }
+  }
+}

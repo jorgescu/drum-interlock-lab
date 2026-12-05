@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Virtual gateway journal input",
+  "description": "A null event advances the independent receiver clock.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "receivedAt": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 86400000
+    },
+    "event": {
+      "anyOf": [
+        {
+          "$ref": "device-event.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": [
+    "receivedAt",
+    "event"
+  ]
+}

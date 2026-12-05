@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.20)
+find_package(Zephyr REQUIRED HINTS $ENV{ZEPHYR_BASE})
+project(drum_tests)
+target_sources(app PRIVATE src/main.c ../../core/controller.c ../../simulator/plant.c)
+target_include_directories(app PRIVATE ../../core ../../simulator ../../firmware/src)

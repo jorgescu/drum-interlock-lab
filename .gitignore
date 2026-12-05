@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+build*/
+twister-out*/
+
+# Local verification outputs
+/.ci-output/
+/release-bundle/

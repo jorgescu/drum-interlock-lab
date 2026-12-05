@@ -1,0 +1,9 @@
+{
+  "project": "drum-interlock",
+  "pip_locks": [
+    "ci/requirements.txt"
+  ],
+  "artifacts": [
+    ".ci-output/first/*.json"
+  ]
+}
