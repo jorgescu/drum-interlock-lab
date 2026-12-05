@@ -26,6 +26,8 @@ jobs:
           python mechanical/verify.py --out proof/evidence.json
           python mechanical/test_verify.py 2>&1 | tee proof/reference.log
           EVIDENCE=proof/evidence.json python mechanical/test_verify.py 2>&1 | tee proof/fresh.log
+          python mechanical/sensitivity.py --out proof
+          cmp mechanical/results/facets.svg proof/facets.svg
           python mechanical/export.py NOMINAL_ASSEMBLY proof/obj
           runout verify proof/obj/pair.json --device cpu --json > proof/manifest.json
           python mechanical/build.py --out proof/index.html

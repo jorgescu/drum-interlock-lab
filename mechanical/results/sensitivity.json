@@ -1,0 +1,2569 @@
+{
+  "revision": "bc1fa5e0d919429add1164e8ed535d0f01096407",
+  "host": {
+    "cpu": "AMD EPYC 9V45 96-Core Processor",
+    "os": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.16",
+    "packages": {
+      "warp-lang": "1.20.0",
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "manifold3d": "3.5.5",
+      "runout": "0.1.0",
+      "jsonschema": "4.26.0"
+    }
+  },
+  "units": "mm",
+  "cpu": {
+    "static": {
+      "passed": true,
+      "pairs": [
+        {
+          "part_a": "drum",
+          "part_b": "housing",
+          "passed": true,
+          "min_distance_mm": 3.8637033051219385,
+          "max_penetration_mm": 0.0,
+          "signed_clearance_mm": 3.8637033051219385,
+          "overlap_mm3": 0.0,
+          "decided_by": "gpu_bvh"
+        }
+      ],
+      "max_overlap_mm3": 0.0,
+      "min_clearance_mm": 3.8637033051219385,
+      "min_keepout_clr_mm": null,
+      "keepout_clearances": [],
+      "coaxial_results": [],
+      "part_components": {
+        "drum": 1,
+        "housing": 1
+      },
+      "single_component_violations": [],
+      "n_pairs_total": 1,
+      "n_pairs_bvh": 1,
+      "n_pairs_boolean": 0,
+      "wall_ms": 288.29772300014156,
+      "stage_ms": {
+        "load_bvh_ms": 0.010686000678106211,
+        "broadphase_ms": 0.12608699944394175,
+        "narrowphase_bvh_ms": 288.132786999995,
+        "boolean_overlap_ms": 0.0,
+        "keepouts_ms": 0.00041000021155923605,
+        "coaxiality_ms": 0.00037099925975780934
+      },
+      "device": "cpu"
+    },
+    "poses": [
+      {
+        "min_distance_mm": 3.8637033051219385,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.8637033051219385,
+        "lower_bound_mm": 3.8637033051219385,
+        "upper_bound_mm": 3.8637033051219385,
+        "n_bvh_active_tris": 656,
+        "wall_ms": 2.928345000327681,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      {
+        "min_distance_mm": 2.9777747886446173,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 2.9777747886446173,
+        "lower_bound_mm": 2.9777747886446173,
+        "upper_bound_mm": 2.9777747886446173,
+        "n_bvh_active_tris": 664,
+        "wall_ms": 2.928345000327681,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      }
+    ],
+    "withdrawal": {
+      "passed": false,
+      "status": "fail",
+      "reason": "blocked",
+      "moving": [
+        "shaft"
+      ],
+      "placed": [
+        "retainer"
+      ],
+      "outward": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "blocked_by": "retainer",
+      "min_gap_mm": 1.0787601425477078e-06,
+      "failure_t_mm": 50.00000107876014,
+      "final_overlap_mm3": {},
+      "sliding": [],
+      "sliding_step_mm": null,
+      "certified_travel_mm": 0.0,
+      "n_evals": 3,
+      "gpu_evals": 3,
+      "wall_ms": 49.55658199833124,
+      "note": "stopped by retainer at 50.0000 mm from final position",
+      "step": null,
+      "step_id": null
+    },
+    "wall": {
+      "passed": true,
+      "thinnest_measured_mm": 2.897777478900217,
+      "p01_mm": 2.897777478900217,
+      "p05_mm": 2.897777478900217,
+      "median_mm": 2.9142103027009445,
+      "worst_point_a": [
+        22.457940958697993,
+        22.62089736620201,
+        -14.60868190942354
+      ],
+      "worst_point_b": [
+        20.40890285299799,
+        20.57185926050201,
+        -14.60868190942354
+      ],
+      "n_rays": 512,
+      "n_valid_hits": 507,
+      "n_violations": 0,
+      "violation_area_frac": 0.0,
+      "slenderness_ratio": 22.776075968762356,
+      "wall_ms": 124.41989599938097,
+      "min_wall_mm": 2,
+      "max_opening_deg": 20.0,
+      "device": "cpu",
+      "sample_points_mm": null,
+      "sample_chords_mm": null,
+      "sample_valid": null
+    }
+  },
+  "numpy": {
+    "static": {
+      "passed": true,
+      "pairs": [
+        {
+          "part_a": "drum",
+          "part_b": "housing",
+          "passed": true,
+          "min_distance_mm": 3.863703305121939,
+          "max_penetration_mm": 0.0,
+          "signed_clearance_mm": 3.863703305121939,
+          "overlap_mm3": 0.0,
+          "decided_by": "cpu_bvh"
+        }
+      ],
+      "max_overlap_mm3": 0.0,
+      "min_clearance_mm": 3.863703305121939,
+      "min_keepout_clr_mm": null,
+      "keepout_clearances": [],
+      "coaxial_results": [],
+      "part_components": {
+        "drum": 1,
+        "housing": 1
+      },
+      "single_component_violations": [],
+      "n_pairs_total": 1,
+      "n_pairs_bvh": 1,
+      "n_pairs_boolean": 0,
+      "wall_ms": 35.47248200084141,
+      "stage_ms": {
+        "load_bvh_ms": 0.005287998646963388,
+        "broadphase_ms": 0.10521600052015856,
+        "narrowphase_bvh_ms": 35.33660999892163,
+        "boolean_overlap_ms": 0.0,
+        "keepouts_ms": 0.00042099964048247784,
+        "coaxiality_ms": 0.00027999885787721723
+      },
+      "device": "numpy"
+    },
+    "poses": [
+      {
+        "min_distance_mm": 3.863703305121939,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.863703305121939,
+        "lower_bound_mm": 3.863703305121939,
+        "upper_bound_mm": 3.863703305121939,
+        "n_bvh_active_tris": 10112,
+        "wall_ms": 21.568367999861948,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      {
+        "min_distance_mm": 2.97777478864462,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 2.97777478864462,
+        "lower_bound_mm": 2.97777478864462,
+        "upper_bound_mm": 2.97777478864462,
+        "n_bvh_active_tris": 6552,
+        "wall_ms": 14.392348999535898,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      }
+    ],
+    "withdrawal": {
+      "passed": false,
+      "status": "fail",
+      "reason": "blocked",
+      "moving": [
+        "shaft"
+      ],
+      "placed": [
+        "retainer"
+      ],
+      "outward": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "blocked_by": "retainer",
+      "min_gap_mm": 4.999999987376214e-07,
+      "failure_t_mm": 50.0000005,
+      "final_overlap_mm3": {},
+      "sliding": [],
+      "sliding_step_mm": null,
+      "certified_travel_mm": 0.0,
+      "n_evals": 8,
+      "gpu_evals": 0,
+      "wall_ms": 21.987300000546384,
+      "note": "stopped by retainer at 50.0000 mm from final position",
+      "step": null,
+      "step_id": null
+    },
+    "wall": {
+      "passed": true,
+      "thinnest_measured_mm": 2.8977774789002138,
+      "p01_mm": 2.897777478900214,
+      "p05_mm": 2.897777478900217,
+      "median_mm": 2.9142103027009445,
+      "worst_point_a": [
+        22.15451225452647,
+        22.924326070373528,
+        18.455595145990237
+      ],
+      "worst_point_b": [
+        20.10547414882647,
+        20.87528796467353,
+        18.455595145990237
+      ],
+      "n_rays": 512,
+      "n_valid_hits": 507,
+      "n_violations": 0,
+      "violation_area_frac": 0.0,
+      "slenderness_ratio": 22.77607596876238,
+      "wall_ms": 3.598655999667244,
+      "min_wall_mm": 2,
+      "max_opening_deg": 20.0,
+      "device": "numpy",
+      "sample_points_mm": null,
+      "sample_chords_mm": null,
+      "sample_valid": null
+    }
+  },
+  "centered": [
+    {
+      "angle_deg": 0,
+      "raw": {
+        "min_distance_mm": 3.9847787923369844,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.9847787923369844,
+        "lower_bound_mm": 3.9847787923369844,
+        "upper_bound_mm": 3.9847787923369844,
+        "n_bvh_active_tris": 816,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.9847787923669813,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 5,
+      "raw": {
+        "min_distance_mm": 3.885840942715275,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.885840942715275,
+        "lower_bound_mm": 3.885840942715275,
+        "upper_bound_mm": 3.885840942715275,
+        "n_bvh_active_tris": 832,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.885840942752367,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 10,
+      "raw": {
+        "min_distance_mm": 3.984778792303465,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.984778792303465,
+        "lower_bound_mm": 3.984778792303465,
+        "upper_bound_mm": 3.984778792303465,
+        "n_bvh_active_tris": 816,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.9847787923669813,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 15,
+      "raw": {
+        "min_distance_mm": 3.8858409427152756,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.8858409427152756,
+        "lower_bound_mm": 3.8858409427152756,
+        "upper_bound_mm": 3.8858409427152756,
+        "n_bvh_active_tris": 832,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.885840942752367,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 20,
+      "raw": {
+        "min_distance_mm": 3.984778792301165,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.984778792301165,
+        "lower_bound_mm": 3.984778792301165,
+        "upper_bound_mm": 3.984778792301165,
+        "n_bvh_active_tris": 816,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.9847787923669813,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 25,
+      "raw": {
+        "min_distance_mm": 3.8858409427168126,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.8858409427168126,
+        "lower_bound_mm": 3.8858409427168126,
+        "upper_bound_mm": 3.8858409427168126,
+        "n_bvh_active_tris": 832,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.885840942752367,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 30,
+      "raw": {
+        "min_distance_mm": 3.9847787923373854,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.9847787923373854,
+        "lower_bound_mm": 3.9847787923373854,
+        "upper_bound_mm": 3.9847787923373854,
+        "n_bvh_active_tris": 816,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.9847787923669813,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 35,
+      "raw": {
+        "min_distance_mm": 3.8858409427316776,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.8858409427316776,
+        "lower_bound_mm": 3.8858409427316776,
+        "upper_bound_mm": 3.8858409427316776,
+        "n_bvh_active_tris": 832,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.885840942752367,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 40,
+      "raw": {
+        "min_distance_mm": 3.984778792329196,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.984778792329196,
+        "lower_bound_mm": 3.984778792329196,
+        "upper_bound_mm": 3.984778792329196,
+        "n_bvh_active_tris": 816,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.9847787923669813,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 45,
+      "raw": {
+        "min_distance_mm": 3.8858409427316785,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.8858409427316785,
+        "lower_bound_mm": 3.8858409427316785,
+        "upper_bound_mm": 3.8858409427316785,
+        "n_bvh_active_tris": 832,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.885840942752367,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 50,
+      "raw": {
+        "min_distance_mm": 3.9847787923291924,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.9847787923291924,
+        "lower_bound_mm": 3.9847787923291924,
+        "upper_bound_mm": 3.9847787923291924,
+        "n_bvh_active_tris": 816,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.9847787923669813,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 55,
+      "raw": {
+        "min_distance_mm": 3.885840942731674,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.885840942731674,
+        "lower_bound_mm": 3.885840942731674,
+        "upper_bound_mm": 3.885840942731674,
+        "n_bvh_active_tris": 832,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.885840942752367,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 60,
+      "raw": {
+        "min_distance_mm": 3.984778792337384,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.984778792337384,
+        "lower_bound_mm": 3.984778792337384,
+        "upper_bound_mm": 3.984778792337384,
+        "n_bvh_active_tris": 816,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.9847787923669813,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 65,
+      "raw": {
+        "min_distance_mm": 3.8858409427168126,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.8858409427168126,
+        "lower_bound_mm": 3.8858409427168126,
+        "upper_bound_mm": 3.8858409427168126,
+        "n_bvh_active_tris": 832,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.885840942752367,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 70,
+      "raw": {
+        "min_distance_mm": 3.9847787923011646,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.9847787923011646,
+        "lower_bound_mm": 3.9847787923011646,
+        "upper_bound_mm": 3.9847787923011646,
+        "n_bvh_active_tris": 816,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.9847787923669813,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 75,
+      "raw": {
+        "min_distance_mm": 3.8858409427152756,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.8858409427152756,
+        "lower_bound_mm": 3.8858409427152756,
+        "upper_bound_mm": 3.8858409427152756,
+        "n_bvh_active_tris": 832,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.885840942752367,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 80,
+      "raw": {
+        "min_distance_mm": 3.9847787923034637,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.9847787923034637,
+        "lower_bound_mm": 3.9847787923034637,
+        "upper_bound_mm": 3.9847787923034637,
+        "n_bvh_active_tris": 816,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.9847787923669813,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 85,
+      "raw": {
+        "min_distance_mm": 3.8858409427152742,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.8858409427152742,
+        "lower_bound_mm": 3.8858409427152742,
+        "upper_bound_mm": 3.8858409427152742,
+        "n_bvh_active_tris": 832,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.885840942752367,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 90,
+      "raw": {
+        "min_distance_mm": 3.9847787923369835,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.9847787923369835,
+        "lower_bound_mm": 3.9847787923369835,
+        "upper_bound_mm": 3.9847787923369835,
+        "n_bvh_active_tris": 816,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.9847787923669813,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 95,
+      "raw": {
+        "min_distance_mm": 3.885840942715276,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.885840942715276,
+        "lower_bound_mm": 3.885840942715276,
+        "upper_bound_mm": 3.885840942715276,
+        "n_bvh_active_tris": 832,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.885840942752367,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 100,
+      "raw": {
+        "min_distance_mm": 3.984778792303465,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.984778792303465,
+        "lower_bound_mm": 3.984778792303465,
+        "upper_bound_mm": 3.984778792303465,
+        "n_bvh_active_tris": 816,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.9847787923669813,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 105,
+      "raw": {
+        "min_distance_mm": 3.885840942715274,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.885840942715274,
+        "lower_bound_mm": 3.885840942715274,
+        "upper_bound_mm": 3.885840942715274,
+        "n_bvh_active_tris": 832,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.885840942752367,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 110,
+      "raw": {
+        "min_distance_mm": 3.984778792301165,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.984778792301165,
+        "lower_bound_mm": 3.984778792301165,
+        "upper_bound_mm": 3.984778792301165,
+        "n_bvh_active_tris": 816,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.9847787923669813,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 115,
+      "raw": {
+        "min_distance_mm": 3.8858409427168126,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.8858409427168126,
+        "lower_bound_mm": 3.8858409427168126,
+        "upper_bound_mm": 3.8858409427168126,
+        "n_bvh_active_tris": 832,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.885840942752367,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 120,
+      "raw": {
+        "min_distance_mm": 3.984778792337386,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.984778792337386,
+        "lower_bound_mm": 3.984778792337386,
+        "upper_bound_mm": 3.984778792337386,
+        "n_bvh_active_tris": 816,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.9847787923669813,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 125,
+      "raw": {
+        "min_distance_mm": 3.885840942731674,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.885840942731674,
+        "lower_bound_mm": 3.885840942731674,
+        "upper_bound_mm": 3.885840942731674,
+        "n_bvh_active_tris": 832,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.885840942752367,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 130,
+      "raw": {
+        "min_distance_mm": 3.9847787923291924,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.9847787923291924,
+        "lower_bound_mm": 3.9847787923291924,
+        "upper_bound_mm": 3.9847787923291924,
+        "n_bvh_active_tris": 816,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.9847787923669813,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 135,
+      "raw": {
+        "min_distance_mm": 3.8858409427316785,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.8858409427316785,
+        "lower_bound_mm": 3.8858409427316785,
+        "upper_bound_mm": 3.8858409427316785,
+        "n_bvh_active_tris": 832,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.885840942752367,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 140,
+      "raw": {
+        "min_distance_mm": 3.9847787923291893,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.9847787923291893,
+        "lower_bound_mm": 3.9847787923291893,
+        "upper_bound_mm": 3.9847787923291893,
+        "n_bvh_active_tris": 816,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.9847787923669813,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 145,
+      "raw": {
+        "min_distance_mm": 3.8858409427316736,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.8858409427316736,
+        "lower_bound_mm": 3.8858409427316736,
+        "upper_bound_mm": 3.8858409427316736,
+        "n_bvh_active_tris": 832,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.885840942752367,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 150,
+      "raw": {
+        "min_distance_mm": 3.9847787923373854,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.9847787923373854,
+        "lower_bound_mm": 3.9847787923373854,
+        "upper_bound_mm": 3.9847787923373854,
+        "n_bvh_active_tris": 816,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.9847787923669813,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 155,
+      "raw": {
+        "min_distance_mm": 3.8858409427168126,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.8858409427168126,
+        "lower_bound_mm": 3.8858409427168126,
+        "upper_bound_mm": 3.8858409427168126,
+        "n_bvh_active_tris": 832,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.885840942752367,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 160,
+      "raw": {
+        "min_distance_mm": 3.9847787923011615,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.9847787923011615,
+        "lower_bound_mm": 3.9847787923011615,
+        "upper_bound_mm": 3.9847787923011615,
+        "n_bvh_active_tris": 816,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.9847787923669813,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 165,
+      "raw": {
+        "min_distance_mm": 3.885840942715274,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.885840942715274,
+        "lower_bound_mm": 3.885840942715274,
+        "upper_bound_mm": 3.885840942715274,
+        "n_bvh_active_tris": 832,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.885840942752367,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 170,
+      "raw": {
+        "min_distance_mm": 3.984778792303465,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.984778792303465,
+        "lower_bound_mm": 3.984778792303465,
+        "upper_bound_mm": 3.984778792303465,
+        "n_bvh_active_tris": 816,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.9847787923669813,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 175,
+      "raw": {
+        "min_distance_mm": 3.885840942715275,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.885840942715275,
+        "lower_bound_mm": 3.885840942715275,
+        "upper_bound_mm": 3.885840942715275,
+        "n_bvh_active_tris": 832,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.885840942752367,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 180,
+      "raw": {
+        "min_distance_mm": 3.9847787923369826,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.9847787923369826,
+        "lower_bound_mm": 3.9847787923369826,
+        "upper_bound_mm": 3.9847787923369826,
+        "n_bvh_active_tris": 816,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.9847787923669813,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 185,
+      "raw": {
+        "min_distance_mm": 3.8858409427152747,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.8858409427152747,
+        "lower_bound_mm": 3.8858409427152747,
+        "upper_bound_mm": 3.8858409427152747,
+        "n_bvh_active_tris": 832,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.885840942752367,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 190,
+      "raw": {
+        "min_distance_mm": 3.9847787923034637,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.9847787923034637,
+        "lower_bound_mm": 3.9847787923034637,
+        "upper_bound_mm": 3.9847787923034637,
+        "n_bvh_active_tris": 816,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.9847787923669813,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 195,
+      "raw": {
+        "min_distance_mm": 3.8858409427152734,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.8858409427152734,
+        "lower_bound_mm": 3.8858409427152734,
+        "upper_bound_mm": 3.8858409427152734,
+        "n_bvh_active_tris": 832,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.885840942752367,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 200,
+      "raw": {
+        "min_distance_mm": 3.984778792301164,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.984778792301164,
+        "lower_bound_mm": 3.984778792301164,
+        "upper_bound_mm": 3.984778792301164,
+        "n_bvh_active_tris": 816,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.9847787923669813,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 205,
+      "raw": {
+        "min_distance_mm": 3.8858409427168126,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.8858409427168126,
+        "lower_bound_mm": 3.8858409427168126,
+        "upper_bound_mm": 3.8858409427168126,
+        "n_bvh_active_tris": 832,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.885840942752367,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 210,
+      "raw": {
+        "min_distance_mm": 3.984778792337384,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.984778792337384,
+        "lower_bound_mm": 3.984778792337384,
+        "upper_bound_mm": 3.984778792337384,
+        "n_bvh_active_tris": 816,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.9847787923669813,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 215,
+      "raw": {
+        "min_distance_mm": 3.885840942731674,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.885840942731674,
+        "lower_bound_mm": 3.885840942731674,
+        "upper_bound_mm": 3.885840942731674,
+        "n_bvh_active_tris": 832,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.885840942752367,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 220,
+      "raw": {
+        "min_distance_mm": 3.984778792329196,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.984778792329196,
+        "lower_bound_mm": 3.984778792329196,
+        "upper_bound_mm": 3.984778792329196,
+        "n_bvh_active_tris": 816,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.9847787923669813,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 225,
+      "raw": {
+        "min_distance_mm": 3.885840942731671,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.885840942731671,
+        "lower_bound_mm": 3.885840942731671,
+        "upper_bound_mm": 3.885840942731671,
+        "n_bvh_active_tris": 832,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.885840942752367,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 230,
+      "raw": {
+        "min_distance_mm": 3.9847787923291893,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.9847787923291893,
+        "lower_bound_mm": 3.9847787923291893,
+        "upper_bound_mm": 3.9847787923291893,
+        "n_bvh_active_tris": 816,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.9847787923669813,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 235,
+      "raw": {
+        "min_distance_mm": 3.8858409427316745,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.8858409427316745,
+        "lower_bound_mm": 3.8858409427316745,
+        "upper_bound_mm": 3.8858409427316745,
+        "n_bvh_active_tris": 832,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.885840942752367,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 240,
+      "raw": {
+        "min_distance_mm": 3.9847787923373854,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.9847787923373854,
+        "lower_bound_mm": 3.9847787923373854,
+        "upper_bound_mm": 3.9847787923373854,
+        "n_bvh_active_tris": 816,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.9847787923669813,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 245,
+      "raw": {
+        "min_distance_mm": 3.885840942716815,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.885840942716815,
+        "lower_bound_mm": 3.885840942716815,
+        "upper_bound_mm": 3.885840942716815,
+        "n_bvh_active_tris": 832,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.885840942752367,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 250,
+      "raw": {
+        "min_distance_mm": 3.984778792301164,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.984778792301164,
+        "lower_bound_mm": 3.984778792301164,
+        "upper_bound_mm": 3.984778792301164,
+        "n_bvh_active_tris": 816,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.9847787923669813,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 255,
+      "raw": {
+        "min_distance_mm": 3.8858409427152742,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.8858409427152742,
+        "lower_bound_mm": 3.8858409427152742,
+        "upper_bound_mm": 3.8858409427152742,
+        "n_bvh_active_tris": 832,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.885840942752367,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 260,
+      "raw": {
+        "min_distance_mm": 3.984778792303465,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.984778792303465,
+        "lower_bound_mm": 3.984778792303465,
+        "upper_bound_mm": 3.984778792303465,
+        "n_bvh_active_tris": 816,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.9847787923669813,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 265,
+      "raw": {
+        "min_distance_mm": 3.885840942715276,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.885840942715276,
+        "lower_bound_mm": 3.885840942715276,
+        "upper_bound_mm": 3.885840942715276,
+        "n_bvh_active_tris": 832,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.885840942752367,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 270,
+      "raw": {
+        "min_distance_mm": 3.984778792336982,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.984778792336982,
+        "lower_bound_mm": 3.984778792336982,
+        "upper_bound_mm": 3.984778792336982,
+        "n_bvh_active_tris": 816,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.9847787923669813,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 275,
+      "raw": {
+        "min_distance_mm": 3.885840942715278,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.885840942715278,
+        "lower_bound_mm": 3.885840942715278,
+        "upper_bound_mm": 3.885840942715278,
+        "n_bvh_active_tris": 832,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.885840942752367,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 280,
+      "raw": {
+        "min_distance_mm": 3.984778792303458,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.984778792303458,
+        "lower_bound_mm": 3.984778792303458,
+        "upper_bound_mm": 3.984778792303458,
+        "n_bvh_active_tris": 816,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.9847787923669813,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 285,
+      "raw": {
+        "min_distance_mm": 3.8858409427152742,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.8858409427152742,
+        "lower_bound_mm": 3.8858409427152742,
+        "upper_bound_mm": 3.8858409427152742,
+        "n_bvh_active_tris": 832,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.885840942752367,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 290,
+      "raw": {
+        "min_distance_mm": 3.984778792301161,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.984778792301161,
+        "lower_bound_mm": 3.984778792301161,
+        "upper_bound_mm": 3.984778792301161,
+        "n_bvh_active_tris": 816,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.9847787923669813,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 295,
+      "raw": {
+        "min_distance_mm": 3.885840942716814,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.885840942716814,
+        "lower_bound_mm": 3.885840942716814,
+        "upper_bound_mm": 3.885840942716814,
+        "n_bvh_active_tris": 832,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.885840942752367,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 300,
+      "raw": {
+        "min_distance_mm": 3.984778792337384,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.984778792337384,
+        "lower_bound_mm": 3.984778792337384,
+        "upper_bound_mm": 3.984778792337384,
+        "n_bvh_active_tris": 816,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.9847787923669813,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 305,
+      "raw": {
+        "min_distance_mm": 3.8858409427316776,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.8858409427316776,
+        "lower_bound_mm": 3.8858409427316776,
+        "upper_bound_mm": 3.8858409427316776,
+        "n_bvh_active_tris": 832,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.885840942752367,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 310,
+      "raw": {
+        "min_distance_mm": 3.984778792329189,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.984778792329189,
+        "lower_bound_mm": 3.984778792329189,
+        "upper_bound_mm": 3.984778792329189,
+        "n_bvh_active_tris": 816,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.9847787923669813,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 315,
+      "raw": {
+        "min_distance_mm": 3.8858409427316776,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.8858409427316776,
+        "lower_bound_mm": 3.8858409427316776,
+        "upper_bound_mm": 3.8858409427316776,
+        "n_bvh_active_tris": 832,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.885840942752367,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 320,
+      "raw": {
+        "min_distance_mm": 3.9847787923291893,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.9847787923291893,
+        "lower_bound_mm": 3.9847787923291893,
+        "upper_bound_mm": 3.9847787923291893,
+        "n_bvh_active_tris": 816,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.9847787923669813,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 325,
+      "raw": {
+        "min_distance_mm": 3.8858409427316745,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.8858409427316745,
+        "lower_bound_mm": 3.8858409427316745,
+        "upper_bound_mm": 3.8858409427316745,
+        "n_bvh_active_tris": 832,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.885840942752367,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 330,
+      "raw": {
+        "min_distance_mm": 3.9847787923373854,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.9847787923373854,
+        "lower_bound_mm": 3.9847787923373854,
+        "upper_bound_mm": 3.9847787923373854,
+        "n_bvh_active_tris": 816,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.9847787923669813,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 335,
+      "raw": {
+        "min_distance_mm": 3.8858409427168157,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.8858409427168157,
+        "lower_bound_mm": 3.8858409427168157,
+        "upper_bound_mm": 3.8858409427168157,
+        "n_bvh_active_tris": 832,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.885840942752367,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 340,
+      "raw": {
+        "min_distance_mm": 3.984778792301164,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.984778792301164,
+        "lower_bound_mm": 3.984778792301164,
+        "upper_bound_mm": 3.984778792301164,
+        "n_bvh_active_tris": 816,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.9847787923669813,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 345,
+      "raw": {
+        "min_distance_mm": 3.8858409427152756,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.8858409427152756,
+        "lower_bound_mm": 3.8858409427152756,
+        "upper_bound_mm": 3.8858409427152756,
+        "n_bvh_active_tris": 832,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.885840942752367,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 350,
+      "raw": {
+        "min_distance_mm": 3.9847787923034628,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.9847787923034628,
+        "lower_bound_mm": 3.9847787923034628,
+        "upper_bound_mm": 3.9847787923034628,
+        "n_bvh_active_tris": 816,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.9847787923669813,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 355,
+      "raw": {
+        "min_distance_mm": 3.885840942715276,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.885840942715276,
+        "lower_bound_mm": 3.885840942715276,
+        "upper_bound_mm": 3.885840942715276,
+        "n_bvh_active_tris": 832,
+        "wall_ms": 0.9820658611058914,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.885840942752367,
+      "status": "PASS"
+    }
+  ],
+  "eccentric": [
+    {
+      "angle_deg": 0,
+      "raw": {
+        "min_distance_mm": 0.7969557584738363,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 0.7969557584738363,
+        "lower_bound_mm": 0.7969557584738363,
+        "upper_bound_mm": 0.7969557584738363,
+        "n_bvh_active_tris": 286,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 0.7969557584733953,
+      "status": "FAIL"
+    },
+    {
+      "angle_deg": 5,
+      "raw": {
+        "min_distance_mm": 0.691929425821164,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 0.691929425821164,
+        "lower_bound_mm": 0.691929425821164,
+        "upper_bound_mm": 0.691929425821164,
+        "n_bvh_active_tris": 264,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 0.6919294258055739,
+      "status": "FAIL"
+    },
+    {
+      "angle_deg": 10,
+      "raw": {
+        "min_distance_mm": 0.7969557584964401,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 0.7969557584964401,
+        "lower_bound_mm": 0.7969557584964401,
+        "upper_bound_mm": 0.7969557584964401,
+        "n_bvh_active_tris": 288,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 0.7969557584733953,
+      "status": "FAIL"
+    },
+    {
+      "angle_deg": 15,
+      "raw": {
+        "min_distance_mm": 0.7162370210275028,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 0.7162370210275028,
+        "lower_bound_mm": 0.7162370210275028,
+        "upper_bound_mm": 0.7162370210275028,
+        "n_bvh_active_tris": 275,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 0.7162370209860409,
+      "status": "FAIL"
+    },
+    {
+      "angle_deg": 20,
+      "raw": {
+        "min_distance_mm": 0.8453859533856376,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 0.8453859533856376,
+        "lower_bound_mm": 0.8453859533856376,
+        "upper_bound_mm": 0.8453859533856376,
+        "n_bvh_active_tris": 278,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 0.8453859533576789,
+      "status": "FAIL"
+    },
+    {
+      "angle_deg": 25,
+      "raw": {
+        "min_distance_mm": 0.7646672159246084,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 0.7646672159246084,
+        "lower_bound_mm": 0.7646672159246084,
+        "upper_bound_mm": 0.7646672159246084,
+        "n_bvh_active_tris": 273,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 0.7646672158703245,
+      "status": "FAIL"
+    },
+    {
+      "angle_deg": 30,
+      "raw": {
+        "min_distance_mm": 0.8938161482965016,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 0.8938161482965016,
+        "lower_bound_mm": 0.8938161482965016,
+        "upper_bound_mm": 0.8938161482965016,
+        "n_bvh_active_tris": 285,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 0.8938161482419624,
+      "status": "FAIL"
+    },
+    {
+      "angle_deg": 35,
+      "raw": {
+        "min_distance_mm": 0.8368514274829553,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 0.8368514274829553,
+        "lower_bound_mm": 0.8368514274829553,
+        "upper_bound_mm": 0.8368514274829553,
+        "n_bvh_active_tris": 274,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 0.8368514274324035,
+      "status": "FAIL"
+    },
+    {
+      "angle_deg": 40,
+      "raw": {
+        "min_distance_mm": 0.9892050110503925,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 0.9892050110503925,
+        "lower_bound_mm": 0.9892050110503925,
+        "upper_bound_mm": 0.9892050110503925,
+        "n_bvh_active_tris": 279,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 0.9892050110458319,
+      "status": "FAIL"
+    },
+    {
+      "angle_deg": 45,
+      "raw": {
+        "min_distance_mm": 0.932240290259879,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 0.932240290259879,
+        "lower_bound_mm": 0.932240290259879,
+        "upper_bound_mm": 0.932240290259879,
+        "n_bvh_active_tris": 278,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 0.9322402902362734,
+      "status": "FAIL"
+    },
+    {
+      "angle_deg": 50,
+      "raw": {
+        "min_distance_mm": 1.0845938738405556,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 1.0845938738405556,
+        "lower_bound_mm": 1.0845938738405556,
+        "upper_bound_mm": 1.0845938738405556,
+        "n_bvh_active_tris": 292,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 1.0845938738497014,
+      "status": "FAIL"
+    },
+    {
+      "angle_deg": 55,
+      "raw": {
+        "min_distance_mm": 1.0501078374347501,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 1.0501078374347501,
+        "lower_bound_mm": 1.0501078374347501,
+        "upper_bound_mm": 1.0501078374347501,
+        "n_bvh_active_tris": 278,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 1.0501078374386248,
+      "status": "FAIL"
+    },
+    {
+      "angle_deg": 60,
+      "raw": {
+        "min_distance_mm": 1.2240430622134295,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 1.2240430622134295,
+        "lower_bound_mm": 1.2240430622134295,
+        "upper_bound_mm": 1.2240430622134295,
+        "n_bvh_active_tris": 320,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 1.2240430622459542,
+      "status": "FAIL"
+    },
+    {
+      "angle_deg": 65,
+      "raw": {
+        "min_distance_mm": 1.189557025829739,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 1.189557025829739,
+        "lower_bound_mm": 1.189557025829739,
+        "upper_bound_mm": 1.189557025829739,
+        "n_bvh_active_tris": 283,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 1.189557025834878,
+      "status": "FAIL"
+    },
+    {
+      "angle_deg": 70,
+      "raw": {
+        "min_distance_mm": 1.3634922505846265,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 1.3634922505846265,
+        "lower_bound_mm": 1.3634922505846265,
+        "upper_bound_mm": 1.3634922505846265,
+        "n_bvh_active_tris": 311,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 1.3634922506422074,
+      "status": "FAIL"
+    },
+    {
+      "angle_deg": 75,
+      "raw": {
+        "min_distance_mm": 1.3495265628636757,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 1.3495265628636757,
+        "lower_bound_mm": 1.3495265628636757,
+        "upper_bound_mm": 1.3495265628636757,
+        "n_bvh_active_tris": 303,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 1.349526562899615,
+      "status": "FAIL"
+    },
+    {
+      "angle_deg": 80,
+      "raw": {
+        "min_distance_mm": 1.5427646715448284,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 1.5427646715448284,
+        "lower_bound_mm": 1.5427646715448284,
+        "upper_bound_mm": 1.5427646715448284,
+        "n_bvh_active_tris": 344,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 1.5427646716061183,
+      "status": "FAIL"
+    },
+    {
+      "angle_deg": 85,
+      "raw": {
+        "min_distance_mm": 1.5287989838507448,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 1.5287989838507448,
+        "lower_bound_mm": 1.5287989838507448,
+        "upper_bound_mm": 1.5287989838507448,
+        "n_bvh_active_tris": 356,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 1.5287989838635259,
+      "status": "FAIL"
+    },
+    {
+      "angle_deg": 90,
+      "raw": {
+        "min_distance_mm": 1.7220370925544204,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 1.7220370925544204,
+        "lower_bound_mm": 1.7220370925544204,
+        "upper_bound_mm": 1.7220370925544204,
+        "n_bvh_active_tris": 356,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 1.7220370925700288,
+      "status": "FAIL"
+    },
+    {
+      "angle_deg": 95,
+      "raw": {
+        "min_distance_mm": 1.7260099173426455,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 1.7260099173426455,
+        "lower_bound_mm": 1.7260099173426455,
+        "upper_bound_mm": 1.7260099173426455,
+        "n_bvh_active_tris": 392,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 1.7260099173554275,
+      "status": "FAIL"
+    },
+    {
+      "angle_deg": 100,
+      "raw": {
+        "min_distance_mm": 1.9356856442451837,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 1.9356856442451837,
+        "lower_bound_mm": 1.9356856442451837,
+        "upper_bound_mm": 1.9356856442451837,
+        "n_bvh_active_tris": 409,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 1.9356856443068313,
+      "status": "FAIL"
+    },
+    {
+      "angle_deg": 105,
+      "raw": {
+        "min_distance_mm": 1.939658469056024,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 1.939658469056024,
+        "lower_bound_mm": 1.939658469056024,
+        "upper_bound_mm": 1.939658469056024,
+        "n_bvh_active_tris": 407,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 1.93965846909223,
+      "status": "FAIL"
+    },
+    {
+      "angle_deg": 110,
+      "raw": {
+        "min_distance_mm": 2.1493341959860506,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 2.1493341959860506,
+        "lower_bound_mm": 2.1493341959860506,
+        "upper_bound_mm": 2.1493341959860506,
+        "n_bvh_active_tris": 467,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 2.1493341960436334,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 115,
+      "raw": {
+        "min_distance_mm": 2.1681186445859995,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 2.1681186445859995,
+        "lower_bound_mm": 2.1681186445859995,
+        "upper_bound_mm": 2.1681186445859995,
+        "n_bvh_active_tris": 463,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 2.1681186445906926,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 120,
+      "raw": {
+        "min_distance_mm": 2.390867275388905,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 2.390867275388905,
+        "lower_bound_mm": 2.390867275388905,
+        "upper_bound_mm": 2.390867275388905,
+        "n_bvh_active_tris": 521,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 2.390867275420188,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 125,
+      "raw": {
+        "min_distance_mm": 2.409651723964094,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 2.409651723964094,
+        "lower_bound_mm": 2.409651723964094,
+        "upper_bound_mm": 2.409651723964094,
+        "n_bvh_active_tris": 541,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 2.4096517239672477,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 130,
+      "raw": {
+        "min_distance_mm": 2.632400354787597,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 2.632400354787597,
+        "lower_bound_mm": 2.632400354787597,
+        "upper_bound_mm": 2.632400354787597,
+        "n_bvh_active_tris": 571,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 2.6324003547967427,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 135,
+      "raw": {
+        "min_distance_mm": 2.66241949466887,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 2.66241949466887,
+        "lower_bound_mm": 2.66241949466887,
+        "upper_bound_mm": 2.66241949466887,
+        "n_bvh_active_tris": 580,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 2.662419494646177,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 140,
+      "raw": {
+        "min_distance_mm": 2.8944791014203686,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 2.8944791014203686,
+        "lower_bound_mm": 2.8944791014203686,
+        "upper_bound_mm": 2.8944791014203686,
+        "n_bvh_active_tris": 633,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 2.8944791014178284,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 145,
+      "raw": {
+        "min_distance_mm": 2.92449824131783,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 2.92449824131783,
+        "lower_bound_mm": 2.92449824131783,
+        "upper_bound_mm": 2.92449824131783,
+        "n_bvh_active_tris": 651,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 2.9244982412672638,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 150,
+      "raw": {
+        "min_distance_mm": 3.156557848093449,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.156557848093449,
+        "lower_bound_mm": 3.156557848093449,
+        "upper_bound_mm": 3.156557848093449,
+        "n_bvh_active_tris": 695,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.156557848038915,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 155,
+      "raw": {
+        "min_distance_mm": 3.1938933863755112,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.1938933863755112,
+        "lower_bound_mm": 3.1938933863755112,
+        "upper_bound_mm": 3.1938933863755112,
+        "n_bvh_active_tris": 716,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.193893386321245,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 160,
+      "raw": {
+        "min_distance_mm": 3.431219131833229,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.431219131833229,
+        "lower_bound_mm": 3.431219131833229,
+        "upper_bound_mm": 3.431219131833229,
+        "n_bvh_active_tris": 736,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.431219131806695,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 165,
+      "raw": {
+        "min_distance_mm": 3.4685546701297283,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.4685546701297283,
+        "lower_bound_mm": 3.4685546701297283,
+        "upper_bound_mm": 3.4685546701297283,
+        "n_bvh_active_tris": 756,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.468554670089025,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 170,
+      "raw": {
+        "min_distance_mm": 3.705880415597518,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.705880415597518,
+        "lower_bound_mm": 3.705880415597518,
+        "upper_bound_mm": 3.705880415597518,
+        "n_bvh_active_tris": 753,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.7058804155744753,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 175,
+      "raw": {
+        "min_distance_mm": 3.7463917543725422,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.7463917543725422,
+        "lower_bound_mm": 3.7463917543725422,
+        "upper_bound_mm": 3.7463917543725422,
+        "n_bvh_active_tris": 801,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.7463917543561136,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 180,
+      "raw": {
+        "min_distance_mm": 3.984778792336982,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.984778792336982,
+        "lower_bound_mm": 3.984778792336982,
+        "upper_bound_mm": 3.984778792336982,
+        "n_bvh_active_tris": 816,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.984778792366981,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 185,
+      "raw": {
+        "min_distance_mm": 3.746391754372543,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.746391754372543,
+        "lower_bound_mm": 3.746391754372543,
+        "upper_bound_mm": 3.746391754372543,
+        "n_bvh_active_tris": 801,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.746391754356114,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 190,
+      "raw": {
+        "min_distance_mm": 3.7058804155975147,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.7058804155975147,
+        "lower_bound_mm": 3.7058804155975147,
+        "upper_bound_mm": 3.7058804155975147,
+        "n_bvh_active_tris": 753,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.705880415574475,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 195,
+      "raw": {
+        "min_distance_mm": 3.468554670129729,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.468554670129729,
+        "lower_bound_mm": 3.468554670129729,
+        "upper_bound_mm": 3.468554670129729,
+        "n_bvh_active_tris": 756,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.4685546700890253,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 200,
+      "raw": {
+        "min_distance_mm": 3.431219131833229,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.431219131833229,
+        "lower_bound_mm": 3.431219131833229,
+        "upper_bound_mm": 3.431219131833229,
+        "n_bvh_active_tris": 736,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.431219131806695,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 205,
+      "raw": {
+        "min_distance_mm": 3.1938933863755095,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.1938933863755095,
+        "lower_bound_mm": 3.1938933863755095,
+        "upper_bound_mm": 3.1938933863755095,
+        "n_bvh_active_tris": 716,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.1938933863212453,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 210,
+      "raw": {
+        "min_distance_mm": 3.156557848093448,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 3.156557848093448,
+        "lower_bound_mm": 3.156557848093448,
+        "upper_bound_mm": 3.156557848093448,
+        "n_bvh_active_tris": 695,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 3.1565578480389145,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 215,
+      "raw": {
+        "min_distance_mm": 2.924498241317833,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 2.924498241317833,
+        "lower_bound_mm": 2.924498241317833,
+        "upper_bound_mm": 2.924498241317833,
+        "n_bvh_active_tris": 651,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 2.9244982412672633,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 220,
+      "raw": {
+        "min_distance_mm": 2.894479101420371,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 2.894479101420371,
+        "lower_bound_mm": 2.894479101420371,
+        "upper_bound_mm": 2.894479101420371,
+        "n_bvh_active_tris": 633,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 2.8944791014178293,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 225,
+      "raw": {
+        "min_distance_mm": 2.662419494668867,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 2.662419494668867,
+        "lower_bound_mm": 2.662419494668867,
+        "upper_bound_mm": 2.662419494668867,
+        "n_bvh_active_tris": 580,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 2.662419494646178,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 230,
+      "raw": {
+        "min_distance_mm": 2.6324003547875967,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 2.6324003547875967,
+        "lower_bound_mm": 2.6324003547875967,
+        "upper_bound_mm": 2.6324003547875967,
+        "n_bvh_active_tris": 571,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 2.6324003547967436,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 235,
+      "raw": {
+        "min_distance_mm": 2.409651723964092,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 2.409651723964092,
+        "lower_bound_mm": 2.409651723964092,
+        "upper_bound_mm": 2.409651723964092,
+        "n_bvh_active_tris": 541,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 2.409651723967248,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 240,
+      "raw": {
+        "min_distance_mm": 2.3908672753889038,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 2.3908672753889038,
+        "lower_bound_mm": 2.3908672753889038,
+        "upper_bound_mm": 2.3908672753889038,
+        "n_bvh_active_tris": 521,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 2.390867275420189,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 245,
+      "raw": {
+        "min_distance_mm": 2.168118644586001,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 2.168118644586001,
+        "lower_bound_mm": 2.168118644586001,
+        "upper_bound_mm": 2.168118644586001,
+        "n_bvh_active_tris": 463,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 2.1681186445906926,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 250,
+      "raw": {
+        "min_distance_mm": 2.149334195986053,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 2.149334195986053,
+        "lower_bound_mm": 2.149334195986053,
+        "upper_bound_mm": 2.149334195986053,
+        "n_bvh_active_tris": 467,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 2.1493341960436334,
+      "status": "PASS"
+    },
+    {
+      "angle_deg": 255,
+      "raw": {
+        "min_distance_mm": 1.939658469056023,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 1.939658469056023,
+        "lower_bound_mm": 1.939658469056023,
+        "upper_bound_mm": 1.939658469056023,
+        "n_bvh_active_tris": 407,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 1.9396584690922298,
+      "status": "FAIL"
+    },
+    {
+      "angle_deg": 260,
+      "raw": {
+        "min_distance_mm": 1.9356856442451837,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 1.9356856442451837,
+        "lower_bound_mm": 1.9356856442451837,
+        "upper_bound_mm": 1.9356856442451837,
+        "n_bvh_active_tris": 409,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 1.9356856443068313,
+      "status": "FAIL"
+    },
+    {
+      "angle_deg": 265,
+      "raw": {
+        "min_distance_mm": 1.7260099173426455,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 1.7260099173426455,
+        "lower_bound_mm": 1.7260099173426455,
+        "upper_bound_mm": 1.7260099173426455,
+        "n_bvh_active_tris": 392,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 1.7260099173554275,
+      "status": "FAIL"
+    },
+    {
+      "angle_deg": 270,
+      "raw": {
+        "min_distance_mm": 1.7220370925544204,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 1.7220370925544204,
+        "lower_bound_mm": 1.7220370925544204,
+        "upper_bound_mm": 1.7220370925544204,
+        "n_bvh_active_tris": 356,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 1.7220370925700292,
+      "status": "FAIL"
+    },
+    {
+      "angle_deg": 275,
+      "raw": {
+        "min_distance_mm": 1.5287989838507448,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 1.5287989838507448,
+        "lower_bound_mm": 1.5287989838507448,
+        "upper_bound_mm": 1.5287989838507448,
+        "n_bvh_active_tris": 356,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 1.5287989838635259,
+      "status": "FAIL"
+    },
+    {
+      "angle_deg": 280,
+      "raw": {
+        "min_distance_mm": 1.5427646715448227,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 1.5427646715448227,
+        "lower_bound_mm": 1.5427646715448227,
+        "upper_bound_mm": 1.5427646715448227,
+        "n_bvh_active_tris": 344,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 1.5427646716061183,
+      "status": "FAIL"
+    },
+    {
+      "angle_deg": 285,
+      "raw": {
+        "min_distance_mm": 1.349526562863678,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 1.349526562863678,
+        "lower_bound_mm": 1.349526562863678,
+        "upper_bound_mm": 1.349526562863678,
+        "n_bvh_active_tris": 303,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 1.3495265628996154,
+      "status": "FAIL"
+    },
+    {
+      "angle_deg": 290,
+      "raw": {
+        "min_distance_mm": 1.3634922505846254,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 1.3634922505846254,
+        "lower_bound_mm": 1.3634922505846254,
+        "upper_bound_mm": 1.3634922505846254,
+        "n_bvh_active_tris": 311,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 1.3634922506422074,
+      "status": "FAIL"
+    },
+    {
+      "angle_deg": 295,
+      "raw": {
+        "min_distance_mm": 1.189557025829739,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 1.189557025829739,
+        "lower_bound_mm": 1.189557025829739,
+        "upper_bound_mm": 1.189557025829739,
+        "n_bvh_active_tris": 283,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 1.189557025834878,
+      "status": "FAIL"
+    },
+    {
+      "angle_deg": 300,
+      "raw": {
+        "min_distance_mm": 1.2240430622134295,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 1.2240430622134295,
+        "lower_bound_mm": 1.2240430622134295,
+        "upper_bound_mm": 1.2240430622134295,
+        "n_bvh_active_tris": 320,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 1.2240430622459542,
+      "status": "FAIL"
+    },
+    {
+      "angle_deg": 305,
+      "raw": {
+        "min_distance_mm": 1.0501078374347534,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 1.0501078374347534,
+        "lower_bound_mm": 1.0501078374347534,
+        "upper_bound_mm": 1.0501078374347534,
+        "n_bvh_active_tris": 278,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 1.0501078374386248,
+      "status": "FAIL"
+    },
+    {
+      "angle_deg": 310,
+      "raw": {
+        "min_distance_mm": 1.0845938738405518,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 1.0845938738405518,
+        "lower_bound_mm": 1.0845938738405518,
+        "upper_bound_mm": 1.0845938738405518,
+        "n_bvh_active_tris": 292,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 1.0845938738497014,
+      "status": "FAIL"
+    },
+    {
+      "angle_deg": 315,
+      "raw": {
+        "min_distance_mm": 0.932240290259879,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 0.932240290259879,
+        "lower_bound_mm": 0.932240290259879,
+        "upper_bound_mm": 0.932240290259879,
+        "n_bvh_active_tris": 278,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 0.9322402902362734,
+      "status": "FAIL"
+    },
+    {
+      "angle_deg": 320,
+      "raw": {
+        "min_distance_mm": 0.9892050110503879,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 0.9892050110503879,
+        "lower_bound_mm": 0.9892050110503879,
+        "upper_bound_mm": 0.9892050110503879,
+        "n_bvh_active_tris": 279,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 0.9892050110458319,
+      "status": "FAIL"
+    },
+    {
+      "angle_deg": 325,
+      "raw": {
+        "min_distance_mm": 0.8368514274829572,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 0.8368514274829572,
+        "lower_bound_mm": 0.8368514274829572,
+        "upper_bound_mm": 0.8368514274829572,
+        "n_bvh_active_tris": 274,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 0.8368514274324044,
+      "status": "FAIL"
+    },
+    {
+      "angle_deg": 330,
+      "raw": {
+        "min_distance_mm": 0.8938161482964979,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 0.8938161482964979,
+        "lower_bound_mm": 0.8938161482964979,
+        "upper_bound_mm": 0.8938161482964979,
+        "n_bvh_active_tris": 285,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 0.8938161482419629,
+      "status": "FAIL"
+    },
+    {
+      "angle_deg": 335,
+      "raw": {
+        "min_distance_mm": 0.764667215924608,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 0.764667215924608,
+        "lower_bound_mm": 0.764667215924608,
+        "upper_bound_mm": 0.764667215924608,
+        "n_bvh_active_tris": 273,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 0.7646672158703245,
+      "status": "FAIL"
+    },
+    {
+      "angle_deg": 340,
+      "raw": {
+        "min_distance_mm": 0.8453859533856374,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 0.8453859533856374,
+        "lower_bound_mm": 0.8453859533856374,
+        "upper_bound_mm": 0.8453859533856374,
+        "n_bvh_active_tris": 278,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 0.8453859533576789,
+      "status": "FAIL"
+    },
+    {
+      "angle_deg": 345,
+      "raw": {
+        "min_distance_mm": 0.7162370210275028,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 0.7162370210275028,
+        "lower_bound_mm": 0.7162370210275028,
+        "upper_bound_mm": 0.7162370210275028,
+        "n_bvh_active_tris": 275,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 0.7162370209860409,
+      "status": "FAIL"
+    },
+    {
+      "angle_deg": 350,
+      "raw": {
+        "min_distance_mm": 0.7969557584964401,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 0.7969557584964401,
+        "lower_bound_mm": 0.7969557584964401,
+        "upper_bound_mm": 0.7969557584964401,
+        "n_bvh_active_tris": 288,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 0.7969557584733953,
+      "status": "FAIL"
+    },
+    {
+      "angle_deg": 355,
+      "raw": {
+        "min_distance_mm": 0.6919294258211619,
+        "max_penetration_mm": 0.0,
+        "signed_clearance_mm": 0.6919294258211619,
+        "lower_bound_mm": 0.6919294258211619,
+        "upper_bound_mm": 0.6919294258211619,
+        "n_bvh_active_tris": 264,
+        "wall_ms": 0.3411457638675428,
+        "has_strict_crossing": false,
+        "overlap_mm3": null
+      },
+      "oracle_mm": 0.6919294258055739,
+      "status": "FAIL"
+    }
+  ]
+}
