@@ -7,6 +7,7 @@ case "${1:-core}" in
     python -m pip install --require-hashes -r ci/requirements.txt
     python -m unittest discover -s tests -p 'test_*.py' -v
     node tests/wasm_parity.mjs
+    node tests/scenarios.mjs
     python -m unittest discover -s telemetry/tests -v
     python -m telemetry replay --seed 7 --out .ci-output/first
     python -m telemetry replay --seed 7 --out .ci-output/second

@@ -72,3 +72,12 @@ Faults latch in the simulated controller and disable the outputs. [Verification 
 This source snapshot is based on archived development revision `27f6183c5ca47daa69257489d67e356f1f43eebc`. The archived revision and historical tags cited above may not be reachable from the new public repository. Historical test and benchmark figures describe the recorded environment; hosted CI must be checked independently. No outbound open-source license has been assigned.
 
 The original team firmware, images and report are not included. The separate lab is a simulation, not hardware safety certification.
+
+### Inspect a transition in space
+
+[Open the spatial twin](https://jorgescu.github.io/work/geometry-lab/?case=drum).
+The independent [scenario worker](console/scenarios.mjs) runs the published C
+module and returns a schema-v1 simulation record. Test it with
+`node tests/scenarios.mjs`. The new workbench uses parameterized illustrative
+geometry. Its door pose and command highlighting consume samples without
+feeding geometry back into the controller. There is no hardware connection.
