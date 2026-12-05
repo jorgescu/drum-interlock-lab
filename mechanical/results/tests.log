@@ -1,0 +1,33 @@
+test_angular_resolution (__main__.Verification.test_angular_resolution) ... ok
+test_integrity (__main__.Verification.test_integrity) ... ok
+test_measurements (__main__.Verification.test_measurements) ... ok
+test_rejection (__main__.Verification.test_rejection) ... ok
+test_replay (__main__.Verification.test_replay) ... Warp CUDA warning: Could not find or load the NVIDIA CUDA driver. GPU execution will not be available.
+ok
+test_resolution_and_backends (__main__.Verification.test_resolution_and_backends) ... ok
+test_withdrawal (__main__.Verification.test_withdrawal) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 1.754s
+
+OK
+NOMINAL_ASSEMBLY step 10 failed 0 of 36
+NOMINAL_ASSEMBLY step 30 failed 0 of 12
+NOMINAL_ASSEMBLY step 60 failed 0 of 6
+ECCENTRIC_ROTATION step 10 failed 21 of 36
+ECCENTRIC_ROTATION step 30 failed 7 of 12
+ECCENTRIC_ROTATION step 60 failed 3 of 6
+Warp 1.20.0 initialized:
+   CUDA Toolkit 13.4, CUDA driver not available (NVRTC compilation available)
+   Devices:
+     "cpu"      : "CPU"
+   Kernel cache:
+     /home/agent/.cache/warp/1.20.0
+Module runout.kernels fb8c612 load on device 'cpu' took 1.89 ms  (cached)
+Module runout.gpu_mesh_prep 9ee883f load on device 'cpu' took 0.32 ms  (cached)
+Module runout.kernels_wall a46232b load on device 'cpu' took 0.31 ms  (cached)
+Module runout.kernels_swept fdc1009 load on device 'cpu' took 0.52 ms  (cached)
+12 cpu 3.8637033051219385
+12 numpy 3.863703305121939
+24 cpu 3.9657794454283866
+72 cpu 3.996192886255753

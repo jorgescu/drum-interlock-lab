@@ -1,0 +1,38 @@
+name: Mechanical evidence
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cpu:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: "3.12"
+      - name: Rebuild and check recorded and fresh evidence
+        run: |
+          set -euo pipefail
+          python -m pip install -r mechanical/requirements.txt playwright==1.62.0
+          mkdir proof
+          runout doctor --device cpu --json > proof/doctor.json
+          python mechanical/verify.py --out proof/evidence.json
+          python mechanical/test_verify.py 2>&1 | tee proof/reference.log
+          EVIDENCE=proof/evidence.json python mechanical/test_verify.py 2>&1 | tee proof/fresh.log
+          python mechanical/export.py NOMINAL_ASSEMBLY proof/obj
+          runout verify proof/obj/pair.json --device cpu --json > proof/manifest.json
+          python mechanical/build.py --out proof/index.html
+          cmp mechanical/index.html proof/index.html
+          cp mechanical/evidence.json proof/reference.json
+          CHROMIUM=$(which google-chrome) python mechanical/browser.py > proof/browser.json
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: mechanical-cpu
+          path: proof/

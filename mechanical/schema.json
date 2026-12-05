@@ -1,0 +1,560 @@
+{
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "source": {
+      "const": "synthetic_geometry"
+    },
+    "engine": {
+      "const": "runout"
+    },
+    "engine_version": {
+      "const": "0.1.0"
+    },
+    "revision": {
+      "const": "bc1fa5e0d919429add1164e8ed535d0f01096407"
+    },
+    "engine_source_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "backend": {
+      "const": "cpu"
+    },
+    "precision": {
+      "const": "FP64"
+    },
+    "units": {
+      "const": "mm"
+    },
+    "segments": {
+      "const": 36
+    },
+    "guard_mm": {
+      "const": 1e-06
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "host": {
+      "type": "object",
+      "minProperties": 1
+    },
+    "inputs": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^[a-f0-9]{64}$"
+      }
+    },
+    "elapsed_ms": {
+      "type": "number",
+      "minimum": 0
+    },
+    "cases": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/case"
+      },
+      "minItems": 9,
+      "maxItems": 9
+    },
+    "meshes": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "v": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              },
+              "minItems": 3,
+              "maxItems": 3
+            },
+            "minItems": 1
+          },
+          "f": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "minItems": 3,
+              "maxItems": 3
+            },
+            "minItems": 1
+          }
+        },
+        "required": [
+          "v",
+          "f"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "source",
+    "engine",
+    "engine_version",
+    "revision",
+    "engine_source_sha256",
+    "backend",
+    "precision",
+    "units",
+    "segments",
+    "guard_mm",
+    "limitations",
+    "host",
+    "inputs",
+    "elapsed_ms",
+    "cases",
+    "meshes"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "status": {
+      "enum": [
+        "PASS",
+        "FAIL",
+        "UNKNOWN",
+        "ERROR",
+        "NOT EVALUATED"
+      ]
+    },
+    "gap": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "$ref": "#/$defs/status"
+        },
+        "raw": {
+          "type": "object",
+          "minProperties": 1
+        },
+        "value": {
+          "type": "number"
+        },
+        "required": {
+          "type": "number",
+          "minimum": 0
+        },
+        "margin": {
+          "type": "number"
+        },
+        "witnesses": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            },
+            "minItems": 3,
+            "maxItems": 3
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "pair": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "collision": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "status",
+        "raw",
+        "value",
+        "required",
+        "margin",
+        "witnesses",
+        "pair",
+        "collision"
+      ],
+      "additionalProperties": false
+    },
+    "sample": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "$ref": "#/$defs/status"
+        },
+        "raw": {
+          "type": "object",
+          "minProperties": 1
+        },
+        "value": {
+          "type": "number"
+        },
+        "required": {
+          "type": "number",
+          "minimum": 0
+        },
+        "margin": {
+          "type": "number"
+        },
+        "witnesses": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            },
+            "minItems": 3,
+            "maxItems": 3
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "pair": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "collision": {
+          "type": "boolean"
+        },
+        "transform": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            },
+            "minItems": 4,
+            "maxItems": 4
+          },
+          "minItems": 4,
+          "maxItems": 4
+        },
+        "angle": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 350,
+          "multipleOf": 10
+        }
+      },
+      "required": [
+        "status",
+        "raw",
+        "value",
+        "required",
+        "margin",
+        "witnesses",
+        "pair",
+        "collision",
+        "transform",
+        "angle"
+      ],
+      "additionalProperties": false
+    },
+    "case": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "enum": [
+            "NOMINAL_ASSEMBLY",
+            "INSUFFICIENT_CLEARANCE",
+            "SHAFT_MISALIGNMENT",
+            "ECCENTRIC_ROTATION",
+            "GEOMETRIC_INTERFERENCE",
+            "BLOCKED_DISASSEMBLY",
+            "THIN_WALL",
+            "INVALID_GEOMETRY",
+            "SHORT_TRAVEL"
+          ]
+        },
+        "checks": {
+          "$ref": "#/$defs/checks"
+        },
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "drift": {
+              "type": "number",
+              "minimum": 0
+            },
+            "orbit": {
+              "type": "number",
+              "minimum": 0
+            },
+            "shaft": {
+              "type": "number",
+              "minimum": 0
+            },
+            "installed": {
+              "type": "boolean"
+            },
+            "band": {
+              "type": "number",
+              "minimum": 0
+            },
+            "travel": {
+              "type": "number",
+              "minimum": 0
+            },
+            "broken": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "drift",
+            "orbit",
+            "shaft",
+            "installed",
+            "band",
+            "travel",
+            "broken"
+          ],
+          "additionalProperties": false
+        },
+        "expected": {
+          "$ref": "#/$defs/status"
+        },
+        "status": {
+          "$ref": "#/$defs/status"
+        },
+        "description": {
+          "type": "string"
+        },
+        "models": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        },
+        "intersection": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "geometry_hash": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "timings_ms": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": {
+            "type": "number",
+            "minimum": 0
+          }
+        },
+        "triangles": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": [
+        "id",
+        "checks",
+        "parameters",
+        "expected",
+        "status",
+        "description",
+        "models",
+        "geometry_hash",
+        "timings_ms",
+        "triangles"
+      ],
+      "additionalProperties": false,
+      "if": {
+        "properties": {
+          "id": {
+            "const": "INVALID_GEOMETRY"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "checks": {
+            "maxProperties": 1
+          },
+          "status": {
+            "const": "ERROR"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "checks": {
+            "required": [
+              "gap",
+              "rear",
+              "front",
+              "removal",
+              "wall"
+            ]
+          }
+        }
+      }
+    },
+    "checks": {
+      "type": "object",
+      "properties": {
+        "mesh": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "$ref": "#/$defs/status"
+            },
+            "raw": {
+              "type": "object",
+              "minProperties": 1,
+              "additionalProperties": {
+                "type": "boolean"
+              }
+            },
+            "reason": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "status",
+            "raw"
+          ],
+          "additionalProperties": false
+        },
+        "gap": {
+          "$ref": "#/$defs/gap"
+        },
+        "front": {
+          "$ref": "#/$defs/gap"
+        },
+        "rear": {
+          "$ref": "#/$defs/gap"
+        },
+        "wall": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "$ref": "#/$defs/status"
+            },
+            "raw": {
+              "type": "object",
+              "minProperties": 1
+            },
+            "value": {
+              "type": "number"
+            },
+            "required": {
+              "type": "number",
+              "minimum": 0
+            },
+            "margin": {
+              "type": "number"
+            },
+            "witnesses": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                },
+                "minItems": 3,
+                "maxItems": 3
+              },
+              "minItems": 2,
+              "maxItems": 2
+            }
+          },
+          "required": [
+            "status",
+            "raw",
+            "value",
+            "required",
+            "margin",
+            "witnesses"
+          ],
+          "additionalProperties": false
+        },
+        "removal": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "$ref": "#/$defs/status"
+            },
+            "raw": {
+              "type": "object",
+              "minProperties": 1
+            },
+            "first_contact_mm": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "requested_mm": {
+              "type": "number",
+              "minimum": 0
+            },
+            "reverse": {
+              "type": [
+                "object",
+                "null"
+              ]
+            }
+          },
+          "required": [
+            "status",
+            "raw",
+            "first_contact_mm",
+            "requested_mm",
+            "reverse"
+          ],
+          "additionalProperties": false
+        },
+        "poses": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "$ref": "#/$defs/status"
+            },
+            "samples": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/sample"
+              },
+              "minItems": 36,
+              "maxItems": 36
+            }
+          },
+          "required": [
+            "status",
+            "samples"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "mesh"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

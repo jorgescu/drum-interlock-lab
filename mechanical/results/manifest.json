@@ -1,0 +1,71 @@
+{
+  "command": "verify",
+  "suite": "NOMINAL_ASSEMBLY",
+  "manifest": "../obj/pair.json",
+  "passed": true,
+  "device": "cpu",
+  "precision": "standard",
+  "fail_fast": false,
+  "n_gates": 1,
+  "n_passed": 1,
+  "n_failed": 0,
+  "n_skipped": 0,
+  "elapsed_ms": 668.3311630004027,
+  "gates": [
+    {
+      "name": "static_1",
+      "type": "static",
+      "status": "pass",
+      "passed": true,
+      "elapsed_ms": 399.25025000047754,
+      "summary": "min_clr=3.9848 mm, overlap=0.0000 mm^3, fails=0/1",
+      "result": {
+        "command": "check",
+        "passed": true,
+        "device": "cpu",
+        "precision": "standard",
+        "min_clearance_required_mm": 2.0,
+        "max_dist_mm": null,
+        "manifold3d_available": true,
+        "n_parts": 2,
+        "parts": [
+          "drum",
+          "housing"
+        ],
+        "n_pairs_total": 1,
+        "n_pairs_failed": 0,
+        "n_pairs_shown": 1,
+        "n_pairs_bvh": 1,
+        "n_pairs_boolean": 0,
+        "min_clearance_mm": 3.9847787923369844,
+        "max_overlap_mm3": 0.0,
+        "wall_ms": 399.14580500044394,
+        "single_component_violations": [],
+        "pairs": [
+          {
+            "part_a": "drum",
+            "part_b": "housing",
+            "passed": true,
+            "min_distance_mm": 3.9847787923369844,
+            "max_penetration_mm": 0.0,
+            "signed_clearance_mm": 3.9847787923369844,
+            "overlap_mm3": 0.0,
+            "decided_by": "gpu_bvh",
+            "point_a_mm": [
+              -22.5166604984,
+              -13.0,
+              -17.0
+            ],
+            "point_b_mm": [
+              -26.128096547493115,
+              -14.68404028668239,
+              -16.999999999999993
+            ]
+          }
+        ],
+        "problems": [],
+        "clash_export": null
+      }
+    }
+  ]
+}
