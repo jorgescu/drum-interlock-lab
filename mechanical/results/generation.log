@@ -1,0 +1,21 @@
+Warp CUDA warning: Could not find or load the NVIDIA CUDA driver. GPU execution will not be available.
+Warp 1.20.0 initialized:
+   CUDA Toolkit 13.4, CUDA driver not available (NVRTC compilation available)
+   Devices:
+     "cpu"      : "CPU"
+   Kernel cache:
+     /home/agent/.cache/warp/1.20.0
+Module runout.kernels fb8c612 load on device 'cpu' took 3.27 ms  (cached)
+Module runout.gpu_mesh_prep 9ee883f load on device 'cpu' took 0.37 ms  (cached)
+Module runout.kernels_wall a46232b load on device 'cpu' took 0.37 ms  (cached)
+NOMINAL_ASSEMBLY PASS {'mesh': 'PASS', 'gap': 'PASS', 'rear': 'PASS', 'front': 'PASS', 'poses': 'PASS', 'removal': 'PASS', 'wall': 'PASS'}
+INSUFFICIENT_CLEARANCE FAIL {'mesh': 'PASS', 'gap': 'FAIL', 'rear': 'PASS', 'front': 'PASS', 'removal': 'PASS', 'wall': 'PASS'}
+SHAFT_MISALIGNMENT FAIL {'mesh': 'PASS', 'gap': 'PASS', 'rear': 'FAIL', 'front': 'FAIL', 'removal': 'PASS', 'wall': 'PASS'}
+ECCENTRIC_ROTATION FAIL {'mesh': 'PASS', 'gap': 'FAIL', 'rear': 'PASS', 'front': 'PASS', 'poses': 'FAIL', 'removal': 'PASS', 'wall': 'PASS'}
+GEOMETRIC_INTERFERENCE FAIL {'mesh': 'PASS', 'gap': 'FAIL', 'rear': 'PASS', 'front': 'PASS', 'removal': 'PASS', 'wall': 'PASS'}
+Module runout.kernels_swept fdc1009 load on device 'cpu' took 0.34 ms  (cached)
+BLOCKED_DISASSEMBLY FAIL {'mesh': 'PASS', 'gap': 'PASS', 'rear': 'PASS', 'front': 'PASS', 'removal': 'FAIL', 'wall': 'PASS'}
+THIN_WALL FAIL {'mesh': 'PASS', 'gap': 'PASS', 'rear': 'PASS', 'front': 'PASS', 'removal': 'PASS', 'wall': 'FAIL'}
+INVALID_GEOMETRY ERROR {'mesh': 'ERROR'}
+SHORT_TRAVEL FAIL {'mesh': 'PASS', 'gap': 'PASS', 'rear': 'PASS', 'front': 'PASS', 'removal': 'FAIL', 'wall': 'PASS'}
+Evidence 256210 bytes; 1452.6841879996937 ms before validation and encoding

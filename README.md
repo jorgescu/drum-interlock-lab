@@ -4,6 +4,12 @@ A Zephyr control experiment for a virtual washing drum. The same C state machine
 
 Open the [offline console](console/index.html). It starts paused in **HEATING** at 4 s with a 30 °C target. With **Door opened** selected, choose **Inject next tick**. At 5 s the controller latches FAULT and all five requests switch off. Restart clears the virtual machine. To compare a slower detector, select **Water sensor stuck** and choose **Replay fault**. The reported level stays at zero while the modeled reservoir fills.
 
+## Mechanical Observability
+
+[Open the 3D workbench](https://jorgescu.github.io/instruments/mechanical/) · [Inspect inputs, measurements and reproduction](mechanical/README.md)
+
+Hold the independent C trace at SPIN and move the eccentric drum through 36 measured poses. Neither model drives the other.
+
 ## Run or inspect
 
 | Entry point | What it exercises |

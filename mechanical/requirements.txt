@@ -1,0 +1,6 @@
+runout @ git+https://github.com/Axial-Compute/runout.git@bc1fa5e0d919429add1164e8ed535d0f01096407
+numpy==2.3.5
+scipy==1.17.0
+warp-lang==1.20.0
+manifold3d==3.5.5
+jsonschema==4.26.0

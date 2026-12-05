@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mechanical Observability · Inspectable Systems</title>
+<meta name="theme-color" content="#000000">
+<meta name="description" content="Inspect physical constraints in a synthetic drum assembly. Replay measured gaps, angular samples and blocked withdrawal alongside independent controller traces.">
+<meta property="og:title" content="Mechanical Observability · Inspectable Systems">
+<meta property="og:image" content="https://jorgescu.github.io/assets/social-c2a.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>@@CSS@@</style></head>
+<body><header><a href="https://jorgescu.github.io/">@@LOGO@@ Inspectable Systems</a><nav><a href="#study">Field notes ↓</a><a href="https://github.com/jorgescu/drum-interlock-lab/tree/main/mechanical">Source</a></nav></header>
+<main><div class="title"><div><p class="tag">Drum Interlock Lab <span>/</span> Inspecting physical constraints</p><h1>Mechanical Observability</h1></div>
+<div class="record">Recorded experiments<br><b>Runout 0.1.0 · CPU · mm</b></div></div>
+<noscript>Enable JavaScript for the offline instrument. The study below is readable without it.</noscript>
+<div id="instrument">
+<div class="selectors">
+<label><b>01</b> Geometry<select id="case"></select></label>
+<label><b>02</b> Measurement<select id="check"></select></label>
+<button id="ab" aria-pressed="false">Compare nominal</button></div>
+<div class="suite">
+<div class="studio">
+<div class="toolbar"><div id="modes"><button aria-pressed="true">Section</button><button>Solid</button><button>X-ray</button><button>Explode</button></div>
+<button id="reset" aria-label="Reset view">Reset ↺</button></div>
+<div class="viewport">
+<canvas id="scene" tabindex="0" aria-label="3D drum. Drag or arrow keys to orbit. Pinch or plus and minus to zoom. Select parts below."></canvas>
+<div class="scale"><span id="scale"></span><b id="projection">ORTHO</b><span>REPLAY</span></div>
+<div class="zoom"><button id="plus" aria-label="Zoom in">+</button><button id="minus" aria-label="Zoom out">−</button></div>
+</div>
+<label class="scrub" id="scrubWrap" hidden><output id="quick"></output><input type="range" aria-label="Scrub current experiment" id="scrub" min="0"></label>
+<div class="utilities"><label>Part <select id="part"></select></label><button id="focus" aria-pressed="false">Locate gap</button><button id="axes" aria-pressed="true">Axes</button></div>
+<div class="micro legend"><i>Drum</i> <i>Housing</i> <i>Shaft</i> <i>Bearings</i> <i>Stop ring</i></div><div class="micro" id="viewHint"></div>
+</div>
+<aside>
+<div class="statusline"><span id="subject" class="tag"></span><strong id="verdict" role="status"></strong></div>
+<div id="reading"></div>
+<div id="readout"></div>
+<p id="description"></p>
+<div id="trajectory" hidden><label>Withdrawal replay <output id="travelout"></output><input id="travel" type="range" min="0" max="100" value="0"></label><button id="end">Move to limit</button></div>
+<div id="rotation" hidden><div class="statusline"><button id="play">Play</button><label for="angle">Drum angle <output id="angleout"></output></label></div>
+<svg id="plot" viewBox="0 0 360 92" aria-label="Sampled clearance in millimeters"></svg>
+<input id="angle" type="range" min="0" max="35" value="0"><div class="micro" id="summary"></div></div>
+<div id="policy" hidden><label>Explore a different minimum (mm) <input id="limit" type="number" min="0" max="10" step="any"></label><div class="micro" id="rescore"></div></div>
+<div id="overall"></div>
+</aside></div>
+<section class="control"><div><div class="tag">Independent clock · C simulator</div><h2 id="controller"></h2><div id="observe"></div></div>
+<div><label>Controller replay <select id="trace"><option value="normal">Normal cycle</option><option value="open_door">Open door</option><option value="stuck_level">Stuck level</option></select></label>
+<label class="micro">Time <output id="second"></output><input id="tick" type="range" min="0"></label><div id="sensors" class="micro"></div></div></section>
+<details id="inspect"><summary>Evidence inspector <span>Inputs · original output · reproduction</span></summary>
+<p id="method"></p><div id="provenance" class="micro"></div>
+<pre id="raw" tabindex="0"></pre><button id="export">Save evidence + meshes</button> <button id="copy">Copy commands</button>
+<pre id="command" tabindex="0">git clone https://github.com/jorgescu/drum-interlock-lab
+cd drum-interlock-lab
+python3.12 -m venv .venv
+. .venv/bin/activate
+python -m pip install -r mechanical/requirements.txt
+runout doctor --device cpu --json
+python mechanical/verify.py --out replay.json
+EVIDENCE=replay.json python mechanical/test_verify.py
+python mechanical/build.py --evidence replay.json</pre>
+</details></div>
+<p class="micro notice">Offline replay · Drag to orbit, pinch to zoom, tap to select. Geometry presets are measured offline. No physical controls.</p>
+<article id="study">@@STUDY@@</article>
+<footer><a href="https://github.com/jorgescu/agent-trace-lab">Related work · Agent Trace Lab</a><a href="https://github.com/Axial-Compute/runout">Verification by Axial Compute Runout</a> · <a href="https://github.com/jorgescu/drum-interlock-lab/tree/main/mechanical">Methods, license and raw data</a> · <a href="#instrument">Back to the instrument ↑</a></footer></main>
+<script id="data" type="application/json">@@DATA@@</script>
+<script id="traces" type="application/json">@@TRACES@@</script>
+<script>@@JS@@</script></body></html>

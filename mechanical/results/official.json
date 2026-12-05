@@ -1,0 +1,49 @@
+{
+  "command": "check",
+  "passed": false,
+  "device": "cpu",
+  "precision": "standard",
+  "min_clearance_required_mm": 0.03,
+  "max_dist_mm": null,
+  "manifold3d_available": true,
+  "n_parts": 2,
+  "parts": [
+    "guide_sleeve",
+    "slide_shaft"
+  ],
+  "n_pairs_total": 1,
+  "n_pairs_failed": 1,
+  "n_pairs_shown": 1,
+  "n_pairs_bvh": 1,
+  "n_pairs_boolean": 0,
+  "min_clearance_mm": 0.0,
+  "max_overlap_mm3": 0.0,
+  "wall_ms": 495.96860600013315,
+  "single_component_violations": [],
+  "pairs": [
+    {
+      "part_a": "guide_sleeve",
+      "part_b": "slide_shaft",
+      "passed": false,
+      "min_distance_mm": 0.0,
+      "max_penetration_mm": 0.0,
+      "signed_clearance_mm": 0.0,
+      "overlap_mm3": 0.0,
+      "decided_by": "gpu_bvh(flush_clear)",
+      "point_a_mm": [
+        13.31009066737813,
+        8.863902335869627,
+        80.0
+      ],
+      "point_b_mm": [
+        13.31009066737813,
+        8.863902335869627,
+        80.0
+      ]
+    }
+  ],
+  "problems": [
+    "Pair (guide_sleeve, slide_shaft): clearance=0.0000 mm, overlap=0.0000 mm^3 (gpu_bvh(flush_clear))"
+  ],
+  "clash_export": null
+}
